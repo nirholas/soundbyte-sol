@@ -1,6 +1,26 @@
 {
   "name": "soundbyte-sol",
   "version": "0.1.0",
+  "description": "Static browser tool that wraps text you type in a SHA-256 hashed JSON record with a byte meter against Solana's 4,096-byte v1 limit. Despite the name it handles no audio: no data-URI decoding, no waveform, no playback. The text is stored as typed.",
+  "keywords": [
+    "sha256",
+    "content-hash",
+    "solana",
+    "transaction-v1",
+    "wallet-standard",
+    "web-crypto",
+    "static-site",
+    "browser-tool"
+  ],
+  "homepage": "https://nirholas.github.io/soundbyte-sol/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/soundbyte-sol.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/soundbyte-sol/issues"
+  },
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {

@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Measure and package tiny audio data URIs and waveform metadata for v1.
+Wrap your text in a hashed JSON record and show how it sizes against the 4,096-byte Solana transaction v1 limit. It handles no audio: no data-URI decoding, no waveform, no playback.
 
 ## User flow
 
